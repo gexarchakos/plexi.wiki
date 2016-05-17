@@ -1,4 +1,4 @@
-## __plexi__: IEEE802.15.4e-TSCH network management entity
+### __plexi__: IEEE802.15.4e-TSCH network management entity
 
 Exarchakos, G., Oztelcan, I., Sarakiotis, D., Liotta, A. "plexi: Adaptive re-scheduling web service of time synchronized low-power wireless networks", 2016, JNCA, Elsevier [in press]  - [cfp](http://www.journals.elsevier.com/journal-of-network-and-computer-applications/call-for-papers/special-issue-on-engineering-future-interoperable-and-open-i) - [preprint](https://george.autonomic-networks.ele.tue.nl/files/plexi.jnca.elsevier.camera.pdf)
 ***
